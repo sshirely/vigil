@@ -9,7 +9,7 @@ import * as path from 'node:path';
 const CORE_DIR = path.resolve(__dirname, '..');
 
 /**
- * Documented allowlist: files from the unrelated pre-existing Vigil app that
+ * Documented allowlist: files that
  * legitimately use banned APIs. Maps relative file name -> banned identifiers
  * allowed in that file. The Wrapping files must never appear here.
  */

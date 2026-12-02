@@ -84,9 +84,9 @@ export function GameOver({
         aria-hidden="true"
         data-slow-fade=""
         className="fixed inset-0 z-50 bg-black"
-        style={{ animation: `vigil-fade-in ${fadeMs}ms linear forwards` }}
+        style={{ animation: `wrap-fade-in ${fadeMs}ms linear forwards` }}
       >
-        <style>{'@keyframes vigil-fade-in{from{opacity:0}to{opacity:1}}'}</style>
+        <style>{'@keyframes wrap-fade-in{from{opacity:0}to{opacity:1}}'}</style>
       </div>
     )
   }
