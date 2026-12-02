@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run tests on save (src core + src test files)",
+      "trigger": "PostFileSave",
+      "matcher": "(^|[\\\\/])src[\\\\/](core[\\\\/].*\\.ts$|.*\\.test\\.tsx?$|.*__tests__[\\\\/].*\\.ts$)",
+      "action": {
+        "type": "command",
+        "command": "npm test"
+      }
+    }
+  ]
+}

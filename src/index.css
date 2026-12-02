@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink font-body text-stone-200 antialiased;
+}
+
+/* Req 3.5: reduced motion keeps only slow opacity fades. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-property: opacity !important;
+    transition-duration: 1s !important;
+  }
+
+  *:not([data-slow-fade]),
+  *:not([data-slow-fade])::before,
+  *:not([data-slow-fade])::after {
+    animation: none !important;
+  }
+}

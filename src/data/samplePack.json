@@ -1,0 +1,77 @@
+{
+  "title": "Horror Revision: Easy Mode",
+  "questions": [
+    {
+      "id": "s1",
+      "text": "What do vampires famously dislike?",
+      "options": ["Garlic", "Pizza", "Moonlight", "Capes"],
+      "correctIndex": 0
+    },
+    {
+      "id": "s2",
+      "text": "What is a group of crows called?",
+      "options": ["A parade", "A murder", "A meeting", "A brunch"],
+      "correctIndex": 1
+    },
+    {
+      "id": "s3",
+      "text": "Which creature is said to turn furry under a full moon?",
+      "options": ["Mothman", "Zombie", "Werewolf", "Accountant"],
+      "correctIndex": 2
+    },
+    {
+      "id": "s4",
+      "text": "Which author wrote Frankenstein?",
+      "options": ["Jane Austen", "Mary Shelley", "Bram Stoker", "Dr. Seuss"],
+      "correctIndex": 1
+    },
+    {
+      "id": "s5",
+      "text": "What are mummies wrapped in?",
+      "options": ["Bandages", "Tinfoil", "Spaghetti", "Receipts"],
+      "correctIndex": 0
+    },
+    {
+      "id": "s6",
+      "text": "Which month has Halloween?",
+      "options": ["March", "July", "December", "October"],
+      "correctIndex": 3
+    },
+    {
+      "id": "s7",
+      "text": "What do you carve for Halloween?",
+      "options": ["Pumpkins", "Turkeys", "Carpets", "Tuesdays"],
+      "correctIndex": 0
+    },
+    {
+      "id": "s8",
+      "text": "Which animal is linked to vampires and sleeps upside down?",
+      "options": ["Sloth", "Owl", "Bat", "Giraffe"],
+      "correctIndex": 2
+    },
+    {
+      "id": "s9",
+      "text": "What does a ghost traditionally say?",
+      "options": ["Moo", "Boo", "Meep", "Invoice attached"],
+      "correctIndex": 1
+    },
+    {
+      "id": "s10",
+      "text": "Which ancient land is famous for its mummies?",
+      "options": ["Egypt", "Iceland", "Canada", "Narnia"],
+      "correctIndex": 0
+    },
+    {
+      "id": "s11",
+      "text": "What does a witch ride in the stories?",
+      "options": ["A bicycle", "A canoe", "A broomstick", "A shopping trolley"],
+      "correctIndex": 2
+    },
+    {
+      "id": "s12",
+      "text": "What traditionally gives a jack-o'-lantern its glow?",
+      "options": ["Candle light", "Disco ball", "Wi-Fi signal", "Fridge light"],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "SSRF guard coverage regression check",
+      "trigger": "PostFileSave",
+      "matcher": "(^|[\\\\/])api[\\\\/]",
+      "action": {
+        "type": "command",
+        "command": "node .kiro/hooks/ssrf-coverage-check.mjs"
+      }
+    }
+  ]
+}
