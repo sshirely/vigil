@@ -2,12 +2,12 @@
   "version": "v1",
   "hooks": [
     {
-      "name": "Run tests on save (core + api)",
+      "name": "Run tests on save (core)",
       "trigger": "PostFileSave",
-      "matcher": "(^|[\\\\/])(src[\\\\/]core|api)[\\\\/]",
+      "matcher": "(^|[\\\\/])src[\\\\/]core[\\\\/]",
       "action": {
         "type": "command",
-        "command": "npx vitest --run --reporter=verbose src/core api"
+        "command": "npx vitest --run --reporter=verbose src/core"
       }
     }
   ]

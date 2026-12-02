@@ -3,14 +3,13 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { findUndersizedControls, gridCellWidth, MIN_TOUCH_PX, MIN_VIEWPORT_PX } from '../touchTargets'
 
-// Req 17.3, 17.4. Vigil (the original app) components are out of scope.
-const VIGIL_FILES = new Set(['App.tsx', 'ExportPanel.tsx', 'InputPanel.tsx', 'KeeperBanner.tsx', 'ListView.tsx', 'SummaryBar.tsx'])
+// Req 17.3, 17.4.
 
 function tsxFiles(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {
     const p = join(dir, name)
     if (statSync(p).isDirectory()) return name === '__tests__' ? [] : tsxFiles(p)
-    return name.endsWith('.tsx') && !VIGIL_FILES.has(name) ? [p] : []
+    return name.endsWith('.tsx') ? [p] : []
   })
 }
 
